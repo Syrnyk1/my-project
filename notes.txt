@@ -1,0 +1,12 @@
+pwd
+ls
+cd
+mkdir
+touch
+
+git status
+git add. 
+gti push
+gti commit -m ""
+gti pull
+
